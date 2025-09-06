@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>About - Web01</title>
+    <meta name="description" content="Learn about our mission to build simple, fast, and beautiful web experiences with minimal setup and great defaults.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="nav" id="siteNav">
+      <div class="nav__inner">
+        <a class="nav__brand" href="index.html">Web01</a>
+        <nav class="nav__links" aria-label="Main navigation">
+          <a class="nav__link" href="index.html">Home</a>
+          <a class="nav__link nav__link--active" href="about.html">About</a>
+          <a class="nav__link" href="index.html#features">Features</a>
+          <a class="nav__link" href="index.html#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="section">
+        <h1>About</h1>
+        <p>This page reuses the same fixed navigation. Hover links and scroll to see styles adapt.</p>
+        <p>Navigate back to <a href="index.html">Home</a> to see the full feature set, or explore the <a href="index.html#features">Features</a> section.</p>
+        <div class="grid grid--2" style="margin-top: 12px;">
+          <article class="card">
+            <h3 class="card__title">Our mission</h3>
+            <p class="card__body">Build simple, fast, and beautiful experiences with minimal setup.</p>
+          </article>
+          <article class="card">
+            <h3 class="card__title">Our approach</h3>
+            <p class="card__body">Start with great defaults, then allow easy customization via CSS variables.</p>
+          </article>
+        </div>
+        <p style="margin-top: 40vh;">Extra space to enable scrolling.</p>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
+

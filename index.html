@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Home - Web01</title>
+    <meta name="description" content="Modern web navigation with interactive hover effects and scroll-based styling. Fast, focused, and composable components.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="nav" id="siteNav">
+      <div class="nav__inner">
+        <a class="nav__brand" href="index.html">Web01</a>
+        <nav class="nav__links" aria-label="Main navigation">
+          <a class="nav__link nav__link--active" href="index.html">Home</a>
+          <a class="nav__link" href="about.html">About</a>
+          <a class="nav__link" href="#features">Features</a>
+          <a class="nav__link" href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="hero">
+        <h1>Welcome</h1>
+        <p>Scroll down or hover the menu to see it react.</p>
+      </section>
+
+      <section id="features" class="section">
+        <div class="section__head">
+          <h2>Features</h2>
+          <p class="muted">Thoughtful defaults, smooth interactions, modern look.</p>
+        </div>
+        <div class="grid grid--3">
+          <article class="card">
+            <div class="card__icon">⚡</div>
+            <h3 class="card__title">Fast</h3>
+            <p class="card__body">Lightweight styles and minimal JS for crisp performance.</p>
+          </article>
+          <article class="card">
+            <div class="card__icon">🎯</div>
+            <h3 class="card__title">Focused</h3>
+            <p class="card__body">Clean layout so your content takes center stage.</p>
+          </article>
+          <article class="card">
+            <div class="card__icon">🧩</div>
+            <h3 class="card__title">Composable</h3>
+            <p class="card__body">Reusable components: cards, grids, buttons, and more.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="testimonials" class="section">
+        <div class="section__head">
+          <h2>Testimonials</h2>
+          <p class="muted">Loved by folks who value speed and simplicity.</p>
+        </div>
+        <div class="grid grid--2">
+          <blockquote class="quote">
+            <p>“The navigation feels fluid and delightful. Exactly what I needed.”</p>
+            <footer>— Alex, Product Designer</footer>
+          </blockquote>
+          <blockquote class="quote">
+            <p>“Setup was instant and the defaults look great without tweaks.”</p>
+            <footer>— Priya, Frontend Engineer</footer>
+          </blockquote>
+        </div>
+      </section>
+
+      <section id="pricing" class="section">
+        <div class="section__head">
+          <h2>Pricing</h2>
+          <p class="muted">Simple and transparent.</p>
+        </div>
+        <div class="grid grid--3">
+          <div class="plan">
+            <div class="plan__name">Starter</div>
+            <div class="plan__price">Free</div>
+            <ul class="plan__features">
+              <li>Basic components</li>
+              <li>Community support</li>
+              <li>MIT License</li>
+            </ul>
+            <a class="btn" href="#contact">Get Started</a>
+          </div>
+          <div class="plan plan--highlight">
+            <div class="badge">Popular</div>
+            <div class="plan__name">Pro</div>
+            <div class="plan__price">$12/mo</div>
+            <ul class="plan__features">
+              <li>All components</li>
+              <li>Email support</li>
+              <li>Theme presets</li>
+            </ul>
+            <a class="btn btn--primary" href="#contact">Choose Pro</a>
+          </div>
+          <div class="plan">
+            <div class="plan__name">Teams</div>
+            <div class="plan__price">$29/mo</div>
+            <ul class="plan__features">
+              <li>Team license</li>
+              <li>Priority support</li>
+              <li>Design tokens</li>
+            </ul>
+            <a class="btn" href="#contact">Contact Sales</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="faq" class="section">
+        <div class="section__head">
+          <h2>FAQ</h2>
+          <p class="muted">Quick answers to common questions.</p>
+        </div>
+        <details class="faq">
+          <summary>Does the nav work on all pages?</summary>
+          <p>Yes, it is fixed and reused across pages like Home and About.</p>
+        </details>
+        <details class="faq">
+          <summary>Can I customize the colors?</summary>
+          <p>Update CSS variables in <code>:root</code> to match your brand.</p>
+        </details>
+      </section>
+
+      <section id="contact" class="section">
+        <h2>Contact</h2>
+        <p>Say hello at <a href="mailto:hello@example.com">hello@example.com</a>.</p>
+        <p>Keep scrolling to keep the nav in its scrolled style.</p>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="footer__inner container">
+        <p class="muted">© <span id="year"></span> Web01. All rights reserved.</p>
+        <div class="footer__links">
+          <a href="#features">Features</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#faq">FAQ</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
+
